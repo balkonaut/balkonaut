@@ -15,7 +15,7 @@ Was noch kommt, steht unter [Geplant](geplant.md).
 
 ## 1.0.5 · 23.11.2026
 
-Zunächst nur die Docker-App (Image `:1.0.5`); die Home-Assistant-Integration bekommt diese Version später über HACS.
+Docker-App (Image `:1.0.5`) und Home-Assistant-Integration (über HACS) enthalten diese Version.
 
 **Docker-App und Home-Assistant-Integration**
 
